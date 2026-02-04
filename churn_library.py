@@ -1,12 +1,10 @@
-# churn_library.py
-
 """
 A library of functions to find customers who are likely to churn.
 This library handles data import, exploratory data analysis,
 feature engineering, model training, and evaluation.
 
-Author: [Your Name/User]
-Date: [Current Date]
+Author: Simon Jeffery
+Date: 04/02/2026
 """
 
 # import libraries

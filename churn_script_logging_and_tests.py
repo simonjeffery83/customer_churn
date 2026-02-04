@@ -1,6 +1,14 @@
+"""
+A library to test and log testing of the churn_library.py library functions.
+
+Author: Simon Jeffery
+Date: 04/02/2026
+"""
+
+
 import os
 import logging
-import churn_library as cls # FIXED: Corrected import name
+import churn_library as cls
 
 logging.basicConfig(
     filename='./logs/churn_library.log',
@@ -28,7 +36,7 @@ def test_import(import_data):
             "Testing import_data: The file doesn't appear to have rows and columns")
         raise err
     
-    return df # FIXED: Added return statement
+    return df 
 
 
 def test_eda(perform_eda, df):
@@ -135,7 +143,7 @@ def test_train_models(train_models, X_train, X_test, y_train, y_test):
         logging.error("Testing train_models: Failed to execute")
         raise err
 
-# FIXED: Wrapped in main() to avoid global variable shadowing warnings
+
 def main():
     # 1. Test Import and get DataFrame
     print("Testing Import Data...")
